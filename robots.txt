@@ -1,0 +1,10 @@
+# Allow all bots
+User-agent: *
+Allow: /
+Disallow: /private/
+
+# Sitemap
+Sitemap: https://florguevara.com/24pasosatupesoideal/sitemap.xml
+
+# Crawl delay (en segundos)
+Crawl-delay: 1
